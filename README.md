@@ -1,8 +1,8 @@
 # KiCad IC Test Socket Keep-Out Footprints & 3D STEP Models (54 Packages, MIT)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25455169.svg)](https://doi.org/10.5281/zenodo.25455169) [![PyPI](https://img.shields.io/pypi/v/ic-test-socket-engineering-tools.svg)](https://pypi.org/project/ic-test-socket-engineering-tools/) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25455169.svg)](https://doi.org/10.5281/zenodo.25455169) [![PyPI](https://img.shields.io/pypi/v/ic-test-socket-engineering-tools.svg)](https://pypi.org/project/ic-test-socket-engineering-tools/) [![awesome-kicad](https://img.shields.io/badge/awesome--kicad-merged-brightgreen)](https://github.com/joanbono/awesome-kicad/pull/71) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Ready-to-use **KiCad 8/9 `.pretty` footprint library** (`IC_Test_Socket_Keepout.pretty`) bundled with **54 matching AP214 3D STEP models** (`IC_Test_Socket_Keepout.3dshapes`) for preliminary IC test socket keep-out planning, mounting-hole placement, and enclosure clearance checks.
+Ready-to-use **KiCad 8/9/10 `.pretty` footprint library** (`IC_Test_Socket_Keepout.pretty`) bundled with **54 matching AP214 3D STEP models** (`IC_Test_Socket_Keepout.3dshapes`) for preliminary IC test socket keep-out planning, mounting-hole placement, and enclosure clearance checks.
 
 Maintained by **Fast IC Socket** ([fasticsocket.com/footprints](https://fasticsocket.com/footprints?utm_source=github&utm_medium=referral&utm_campaign=kicad_footprints_v1)) — custom IC test sockets, HTOL/burn-in sockets, room-temperature open/short continuity fixtures, and 4-wire Kelvin power sockets (`BGA`, `FCBGA`, `QFN`, `DFN`, `WSON`, `WLCSP`, `LGA`, `SOIC`, `TSSOP`, `QFP`, `TO-247-4L Kelvin`, `TOLL-8L`, `D2PAK-7L`, `LFPAK56`).
 
@@ -17,7 +17,7 @@ Maintained by **Fast IC Socket** ([fasticsocket.com/footprints](https://fasticso
 - **`4× NPTH Pads`**: Unplated mounting through-holes (`M2`, `M2.5`, `M3`) at exact pitch and drill diameter from `catalog.json`
 - **3D Model Link**: `${FASTICSOCKET_3DMODEL_DIR}/<slug>.step` pointing directly to the bundled AP214 `.step` solid
 
-## Quick Setup in KiCad 8 / KiCad 9
+## Quick Setup in KiCad 8 / KiCad 9 / KiCad 10
 
 1. Clone this repository:
    ```bash
@@ -42,9 +42,10 @@ Zero external Python dependencies required.
 ## Companion Open-Source Resources
 
 - **54-Package 3D STEP & 2D DXF Keep-Out Library (MIT)**: [ic-test-socket-3d-step-library](https://github.com/uu0913199-dot/ic-test-socket-3d-step-library) (listed in [`joanbono/awesome-kicad`](https://github.com/joanbono/awesome-kicad/pull/71))
-- **Python CLI Engineering Calculators (MIT, PyPI `v1.3.0`)**: `pip install ic-test-socket-engineering-tools` (`socket-force-estimator`, `fcbga-warpage-calc`, `pcb-keepout-rfq`, `soic-cavity-matcher`) — [PyPI](https://pypi.org/project/ic-test-socket-engineering-tools/) · [GitHub](https://github.com/uu0913199-dot/ic-test-socket-engineering-tools)
+- **Python CLI Engineering Calculators (MIT, PyPI `v1.5.0`, 6 CLIs)**: `pip install ic-test-socket-engineering-tools` (`socket-force-estimator`, `fcbga-warpage-calc`, `pcb-keepout-rfq`, `soic-cavity-matcher`, `burnin-polymer-selector`, `kelvin-creepage-sizer`) — [PyPI](https://pypi.org/project/ic-test-socket-engineering-tools/) · [GitHub](https://github.com/uu0913199-dot/ic-test-socket-engineering-tools)
 - **Permanent Archives**: [CERN Zenodo DOI `10.5281/zenodo.25455169`](https://doi.org/10.5281/zenodo.25455169) · [Internet Archive Mirror](https://archive.org/details/fast-ic-socket-54pkg-cad-dataset-v1.0.0)
-- **Interactive 3D Viewer & Calculators**: [fasticsocket.com/footprints](https://fasticsocket.com/footprints?utm_source=github&utm_medium=referral&utm_campaign=kicad_footprints_v1) · [fasticsocket.com/specs](https://fasticsocket.com/specs?utm_source=github&utm_medium=referral&utm_campaign=kicad_footprints_v1)
+- **Interactive 3D Viewer, Drop-In Checker & Calculators**: [fasticsocket.com/footprints](https://fasticsocket.com/footprints?utm_source=github&utm_medium=referral&utm_campaign=kicad_footprints_v1) · [fasticsocket.com/specs](https://fasticsocket.com/specs?utm_source=github&utm_medium=referral&utm_campaign=kicad_footprints_v1) · [fasticsocket.com/second-source](https://fasticsocket.com/second-source?utm_source=github&utm_medium=referral&utm_campaign=kicad_footprints_v1) · [fasticsocket.com/applications](https://fasticsocket.com/applications?utm_source=github&utm_medium=referral&utm_campaign=kicad_footprints_v1)
+- **Engineering Video Walkthroughs (`@Fasticsocket`)**: [QFN-32 3-Plate CNC](https://youtu.be/OJKU91BA8is) · [TO-247-4L Kelvin](https://youtu.be/oa2m_OZyeuM) · [FCBGA-1760 Warpage](https://youtu.be/bmGZjldjSMQ) · [SOIC vs. TSSOP](https://youtu.be/tz2I9HQ4uKE) · [Channel & 12 Shorts](https://www.youtube.com/@Fasticsocket)
 
 ## Included Footprints (54 Packages)
 
