@@ -1,0 +1,43 @@
+{
+  "$schema": "https://go.kicad.org/pcm/schemas/v1",
+  "name": "IC Test Socket Keep-Out Footprints & 3D STEP",
+  "description": "54 parametric IC test socket mechanical keep-out footprints (4x NPTH) and AP214 3D STEP models",
+  "description_full": "Preliminary mechanical keep-out courtyards (F.CrtYd), outer socket body outlines (F.SilkS, F.Fab), inner DUT IC pockets (Dwgs.User), Pin-1 chamfers, 4x NPTH mounting holes (M2, M2.5, M3), and 54 matching AP214 3D STEP solids across BGA, FCBGA, eMMC/UFS, LGA, QFN, LFCSP, DFN, WSON, WLCSP, LQFP, TQFP, SOIC, TSSOP, PLCC/CLCC, SiP, TO-247-4L Kelvin, TOLL-8L, D2PAK-7L, and LFPAK56 IC test sockets. Verify final coordinates against your released package outline drawing (POD) before fabrication.",
+  "identifier": "com.github.uu0913199-dot.ic-test-socket-keepout",
+  "type": "library",
+  "author": {
+    "name": "Fast IC Socket Engineering",
+    "contact": {
+      "web": "https://fasticsocket.com/footprints",
+      "email": "sales@fasticsocket.com"
+    }
+  },
+  "maintainer": {
+    "name": "Fast IC Socket Engineering",
+    "contact": {
+      "web": "https://fasticsocket.com/footprints",
+      "email": "sales@fasticsocket.com"
+    }
+  },
+  "license": "MIT",
+  "resources": {
+    "homepage": "https://fasticsocket.com/footprints",
+    "repository": "https://github.com/uu0913199-dot/kicad-ic-test-socket-footprints",
+    "Zenodo DOI": "https://doi.org/10.5281/zenodo.25623467"
+  },
+  "tags": [
+    "footprints",
+    "3d-models",
+    "test-socket",
+    "keepout",
+    "bga",
+    "qfn"
+  ],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "status": "stable",
+      "kicad_version": "8.0"
+    }
+  ]
+}

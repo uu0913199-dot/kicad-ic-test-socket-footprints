@@ -1,0 +1,23 @@
+{
+  "$schema": "https://go.kicad.org/pcm/schemas/v1",
+  "name": "Fast IC Socket Open KiCad Libraries (MIT)",
+  "maintainer": {
+    "name": "Fast IC Socket Engineering",
+    "contact": {
+      "web": "https://fasticsocket.com/footprints",
+      "email": "sales@fasticsocket.com"
+    }
+  },
+  "packages": {
+    "url": "https://raw.githubusercontent.com/uu0913199-dot/kicad-ic-test-socket-footprints/main/pcm/packages.json",
+    "sha256": "d271ef8e78dc68c914b74ca5994f1efc6a5245a4fe99e238c5e8958e13d1be3a",
+    "update_time_utc": "2026-12-25 10:01:29",
+    "update_timestamp": 1798192889
+  },
+  "resources": {
+    "url": "https://raw.githubusercontent.com/uu0913199-dot/kicad-ic-test-socket-footprints/main/pcm/resources.zip",
+    "sha256": "056441821eb6987fcfb402b6384cb42ca15f4e79b982dadbbd8df775d6ff6ece",
+    "update_time_utc": "2026-12-25 10:01:29",
+    "update_timestamp": 1798192889
+  }
+}

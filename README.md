@@ -1,6 +1,6 @@
 # KiCad IC Test Socket Keep-Out Footprints & 3D STEP Models (54 Packages, MIT)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25455169.svg)](https://doi.org/10.5281/zenodo.25455169) [![PyPI](https://img.shields.io/pypi/v/ic-test-socket-engineering-tools.svg)](https://pypi.org/project/ic-test-socket-engineering-tools/) [![awesome-kicad](https://img.shields.io/badge/awesome--kicad-merged-brightgreen)](https://github.com/joanbono/awesome-kicad/pull/71) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25623467.svg)](https://doi.org/10.5281/zenodo.25623467) [![PyPI](https://img.shields.io/pypi/v/ic-test-socket-engineering-tools.svg)](https://pypi.org/project/ic-test-socket-engineering-tools/) [![KiCad PCM](https://img.shields.io/badge/KiCad_8%2F9%2F10-PCM_v1.1.0-314CB0)](https://github.com/uu0913199-dot/kicad-ic-test-socket-footprints/releases/tag/v1.1.0) [![awesome-kicad](https://img.shields.io/badge/awesome--kicad-merged-brightgreen)](https://github.com/joanbono/awesome-kicad/pull/71) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Ready-to-use **KiCad 8/9/10 `.pretty` footprint library** (`IC_Test_Socket_Keepout.pretty`) bundled with **54 matching AP214 3D STEP models** (`IC_Test_Socket_Keepout.3dshapes`) for preliminary IC test socket keep-out planning, mounting-hole placement, and enclosure clearance checks.
 
@@ -19,6 +19,19 @@ Maintained by **Fast IC Socket** ([fasticsocket.com/footprints](https://fasticso
 
 ## Quick Setup in KiCad 8 / KiCad 9 / KiCad 10
 
+### Option A — 1-Click Install via KiCad Plugin and Content Manager (PCM, `v1.1.0`)
+
+1. Open KiCad (`8.0+`, `9.0+`, or `10.0+`) → **Plugin and Content Manager** → click **Manage…** (next to the Repository dropdown).
+2. Click **+** (Add Repository) and paste our custom PCM repository URL:
+   ```text
+   https://raw.githubusercontent.com/uu0913199-dot/kicad-ic-test-socket-footprints/main/pcm/repository.json
+   ```
+3. Switch to the **Fast IC Socket Open KiCad Libraries (MIT)** repository, click **Install** on **IC Test Socket Keep-Out Footprints & 3D STEP** (`com.github.uu0913199-dot.ic-test-socket-keepout`), and click **Apply Pending Changes**.
+   - *(Alternatively, download [`IC_Test_Socket_Keepout-KiCad-PCM-v1.1.0.zip`](https://github.com/uu0913199-dot/kicad-ic-test-socket-footprints/releases/tag/v1.1.0) and click **Install from File…** in KiCad PCM.)*
+   - KiCad automatically mounts `PCM_IC_Test_Socket_Keepout` in your footprint table and resolves all 54 3D `.step` models via `${KICAD8_3RD_PARTY}` with zero manual path setup.
+
+### Option B — Manual Git Clone
+
 1. Clone this repository:
    ```bash
    git clone https://github.com/uu0913199-dot/kicad-ic-test-socket-footprints.git
@@ -35,15 +48,16 @@ Maintained by **Fast IC Socket** ([fasticsocket.com/footprints](https://fasticso
 ```bash
 python3 scripts/generate_kicad_pretty.py
 python3 scripts/validate_kicad_mods.py
+python3 scripts/build_kicad_pcm.py
 ```
 
 Zero external Python dependencies required.
 
 ## Companion Open-Source Resources
 
-- **54-Package 3D STEP & 2D DXF Keep-Out Library (MIT)**: [ic-test-socket-3d-step-library](https://github.com/uu0913199-dot/ic-test-socket-3d-step-library) (listed in [`joanbono/awesome-kicad`](https://github.com/joanbono/awesome-kicad/pull/71))
-- **Python CLI Engineering Calculators (MIT, PyPI `v1.5.0`, 6 CLIs)**: `pip install ic-test-socket-engineering-tools` (`socket-force-estimator`, `fcbga-warpage-calc`, `pcb-keepout-rfq`, `soic-cavity-matcher`, `burnin-polymer-selector`, `kelvin-creepage-sizer`) — [PyPI](https://pypi.org/project/ic-test-socket-engineering-tools/) · [GitHub](https://github.com/uu0913199-dot/ic-test-socket-engineering-tools)
-- **Permanent Archives**: [CERN Zenodo DOI `10.5281/zenodo.25455169`](https://doi.org/10.5281/zenodo.25455169) · [Internet Archive Mirror](https://archive.org/details/fast-ic-socket-54pkg-cad-dataset-v1.0.0)
+- **54-Package 3D STEP & 2D DXF Keep-Out Library (MIT)**: [ic-test-socket-3d-step-library](https://github.com/uu0913199-dot/ic-test-socket-3d-step-library) (listed in [`joanbono/awesome-kicad`](https://github.com/joanbono/awesome-kicad/pull/71) · discussed on [KiCad.info Forum `#72936`](https://forum.kicad.info/t/open-mit-library-54-parametric-ic-test-socket-3d-step-ap214-dxf-keep-out-models/72936))
+- **Python CLI Engineering Calculators (MIT, PyPI `v1.6.0`, 7 CLIs)**: `pip install ic-test-socket-engineering-tools` (`socket-force-estimator`, `fcbga-warpage-calc`, `pcb-keepout-rfq`, `soic-cavity-matcher`, `burnin-polymer-selector`, `kelvin-creepage-sizer`, `rf-socket-bandwidth-calc`) — [PyPI](https://pypi.org/project/ic-test-socket-engineering-tools/) · [GitHub](https://github.com/uu0913199-dot/ic-test-socket-engineering-tools)
+- **Permanent Archives**: [CERN Zenodo Dataset `v1.1.0` (`10.5281/zenodo.25623467`)](https://doi.org/10.5281/zenodo.25623467) · [Concept DOI `10.5281/zenodo.25455168`](https://doi.org/10.5281/zenodo.25455168) · [Internet Archive Mirror](https://archive.org/details/fast-ic-socket-54pkg-cad-dataset-v1.0.0)
 - **Interactive 3D Viewer, Drop-In Checker & Calculators**: [fasticsocket.com/footprints](https://fasticsocket.com/footprints?utm_source=github&utm_medium=referral&utm_campaign=kicad_footprints_v1) · [fasticsocket.com/specs](https://fasticsocket.com/specs?utm_source=github&utm_medium=referral&utm_campaign=kicad_footprints_v1) · [fasticsocket.com/second-source](https://fasticsocket.com/second-source?utm_source=github&utm_medium=referral&utm_campaign=kicad_footprints_v1) · [fasticsocket.com/applications](https://fasticsocket.com/applications?utm_source=github&utm_medium=referral&utm_campaign=kicad_footprints_v1)
 - **Engineering Video Walkthroughs (`@Fasticsocket`)**: [QFN-32 3-Plate CNC](https://youtu.be/OJKU91BA8is) · [TO-247-4L Kelvin](https://youtu.be/oa2m_OZyeuM) · [FCBGA-1760 Warpage](https://youtu.be/bmGZjldjSMQ) · [SOIC vs. TSSOP](https://youtu.be/tz2I9HQ4uKE) · [Channel & 12 Shorts](https://www.youtube.com/@Fasticsocket)
 
